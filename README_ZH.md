@@ -6,6 +6,8 @@
 
 一款**零后端、纯前端的 Agent 轨迹与上下文调试器**，基于 React + TypeScript + Vite + Tailwind CSS 构建。只需将本地 `.jsonl` / `.json` 执行日志（以及可选的配对截图）拖入浏览器，即可完成瀑布流耗时分析、视觉定位命中点叠加、阶段耗时拆分、任意两个 Span 的上下文 Diff 与脱敏复盘导出——所有解析均在本地浏览器内存完成，不上传任何数据。
 
+![agent-trace-viewer 瀑布图与 Trace Diff 演示](docs/demo.gif)
+
 ## 自动识别的 4 类轨迹格式
 
 1. **`fastcua`（`steps.jsonl`）**：原生解析 `start` / `plan` / `step` / `result` / `end` 事件，展示 `locate_ms` / `act_ms` / `settle_ms` / `verify_ms` 阶段耗时拆分条，并在配对截图上按真实坐标叠加定位命中点十字准星（坐标、定位来源与置信度）。

@@ -6,6 +6,8 @@
 
 A **zero-backend, pure-frontend Agent Trace & Context Debugger** built with React, TypeScript, Vite, and Tailwind CSS. Drop any local `.jsonl` or `.json` execution log (plus optional paired screenshots) into your browser to inspect waterfall timelines, hit-point crosshairs, timing breakdowns, and turn-by-turn context diffs — with zero data ever leaving your machine.
 
+![agent-trace-viewer demo](docs/demo.gif)
+
 ## Supported Formats (Auto-Detected)
 
 1. **`fastcua` (`steps.jsonl`)**: Parses `start`, `plan`, `step`, `result`, and `end` events, renders stacked `locate_ms` / `act_ms` / `settle_ms` / `verify_ms` breakdown bars, and overlays locator hit-point crosshairs (`x`, `y`, `src`, `conf`) directly on paired screenshots.

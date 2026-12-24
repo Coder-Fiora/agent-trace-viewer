@@ -26,16 +26,16 @@ export const App: React.FC = () => {
     try {
       const fileMap: Record<SampleId, { path: string; name: string; shots?: string[] }> = {
         fastcua: {
-          path: '/samples/fastcua-calc-run.jsonl',
+          path: './samples/fastcua-calc-run.jsonl',
           name: 'fastcua-calc-run.jsonl',
           shots: ['step_01.svg', 'step_02.svg'],
         },
         'mcp-gate': {
-          path: '/samples/mcp-gate-audit.jsonl',
+          path: './samples/mcp-gate-audit.jsonl',
           name: 'mcp-gate-audit.jsonl',
         },
         openai: {
-          path: '/samples/openai-tool-session.json',
+          path: './samples/openai-tool-session.json',
           name: 'openai-tool-session.json',
         },
       };
@@ -45,7 +45,7 @@ export const App: React.FC = () => {
       const text = await res.text();
       const shots: Record<string, string> = {};
       for (const s of meta.shots ?? []) {
-        shots[s] = `/samples/${s}`;
+        shots[s] = `./samples/${s}`;
       }
       const parsed = parseTraceText(text, meta.name, shots);
       setTrace(parsed);
