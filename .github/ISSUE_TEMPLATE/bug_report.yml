@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a reproducible bug or unexpected behavior in agent-trace-viewer
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal command, input snippet, or steps to trigger the issue. (Remove any secrets/PII!)
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Browser & version, trace format (fastcua / mcp-gate / openai / generic)"
+    validations:
+      required: false
